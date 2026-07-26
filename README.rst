@@ -1,4 +1,4 @@
-pulp
+Optiflow
 **************************
 
 .. image:: https://travis-ci.org/coin-or/pulp.svg?branch=master
@@ -10,11 +10,11 @@ pulp
     :target: https://pypi.org/project/PuLP/
     :alt: PyPI - Downloads
 
-PuLP is an linear and mixed integer programming modeler written in Python. With PuLP, it is simple to create MILP optimisation problems and solve them with the latest open-source (or proprietary) solvers.  PuLP can generate MPS or LP files and call solvers such as GLPK_, COIN-OR CLP/`CBC`_, CPLEX_, GUROBI_, MOSEK_, XPRESS_, CHOCO_, MIPCL_, HiGHS_, SCIP_/FSCIP_, and OR-Tools `CP-SAT`_ (via the ``CPSAT`` API).
+optiflow is an linear and mixed integer programming modeler written in Python. With PuLP, it is simple to create MILP optimisation problems and solve them with the latest open-source (or proprietary) solvers.  PuLP can generate MPS or LP files and call solvers such as GLPK_, COIN-OR CLP/`CBC`_, CPLEX_, GUROBI_, MOSEK_, XPRESS_, CHOCO_, MIPCL_, HiGHS_, SCIP_/FSCIP_, and OR-Tools `CP-SAT`_ (via the ``CPSAT`` API).
 
 The documentation for PuLP can be `found here <https://coin-or.github.io/pulp/>`_.
 
-PuLP is part of the `COIN-OR project <https://www.coin-or.org/>`_. 
+optiflow is part of the `COIN-OR project <https://www.coin-or.org/>`_. 
 
 .. important::
 
